@@ -1,19 +1,33 @@
-import { CheckCircle2 } from 'lucide-react';
-import { ABOUT_PARAGRAPHS, IDENTITY, PRINCIPLES } from '../data/identity.js';
+import { motion } from 'framer-motion';
+import { ABOUT_PARAGRAPHS, DOSSIER_METADATA, IDENTITY, PRINCIPLES } from '../data/identity.js';
 
 export function About() {
   return (
-    <section id="about" className="section">
+    <section id="about" className="section section-graphite">
       <div className="container">
-        <div className="eyebrow-row">
-          <span className="eyebrow-index">01</span>
-          <span className="eyebrow-line" />
-          <span className="eyebrow-label">Biography</span>
-        </div>
-        <h2 className="section-title">About Harsh Sanam</h2>
+        <motion.div
+          className="section-head"
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.5 }}
+        >
+          <div className="section-meta">
+            <span className="idx">01</span>
+            <span className="rule" />
+            <span>Dossier · Biography</span>
+          </div>
+          <h2 className="section-title">About Harsh Sanam</h2>
+        </motion.div>
 
         <div className="about-grid">
-          <figure className="about-photo-card">
+          <motion.figure
+            className="about-aside"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.55 }}
+          >
             <img
               src={IDENTITY.portraitSecondary.src}
               alt={IDENTITY.portraitSecondary.alt}
@@ -22,29 +36,37 @@ export function About() {
               loading="lazy"
               decoding="async"
             />
-            <figcaption className="about-photo-footer">
-              <strong>{IDENTITY.fullName}</strong>
-              <span>{IDENTITY.location}</span>
+            <figcaption className="meta-table">
+              {DOSSIER_METADATA.map((item) => (
+                <div key={item.key} className="meta-row">
+                  <span className="meta-k">{item.key}</span>
+                  <span className="meta-v">{item.value}</span>
+                </div>
+              ))}
             </figcaption>
-          </figure>
+          </motion.figure>
 
-          <div className="about-copy">
-            {ABOUT_PARAGRAPHS.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
+          <motion.div
+            className="about-prose"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.18 }}
+            transition={{ duration: 0.55, delay: 0.08 }}
+          >
+            {ABOUT_PARAGRAPHS.map((text, idx) => (
+              <p key={idx}>{text}</p>
             ))}
 
-            <div className="principles-list">
+            <div className="principles-strip">
               {PRINCIPLES.map((item) => (
-                <div key={item.title} className="principle-item">
-                  <CheckCircle2 size={18} aria-hidden="true" />
-                  <div>
-                    <strong>{item.title}</strong>
-                    <span>{item.text}</span>
-                  </div>
+                <div key={item.index} className="principle-col">
+                  <span>{item.index} //</span>
+                  <strong>{item.title}</strong>
+                  <p>{item.text}</p>
                 </div>
               ))}
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>
