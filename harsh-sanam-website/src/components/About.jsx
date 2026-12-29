@@ -31,6 +31,7 @@ export function About() {
             <img
               src={IDENTITY.portraitSecondary.src}
               alt={IDENTITY.portraitSecondary.alt}
+              title={IDENTITY.portraitSecondary.title}
               width={IDENTITY.portraitSecondary.width}
               height={IDENTITY.portraitSecondary.height}
               loading="lazy"

@@ -13,14 +13,16 @@ export const IDENTITY = {
   portraitMain: {
     src: '/images/harsh-sanam-cybersecurity.jpg',
     alt: 'Harsh Sanam, cybersecurity and digital intelligence creator from Quetta, Pakistan.',
-    width: 1000,
-    height: 1120,
+    title: 'Harsh Sanam — Cybersecurity & Digital Intelligence Creator',
+    width: 756,
+    height: 843,
   },
   portraitSecondary: {
     src: '/images/harsh-sanam-portrait.jpg',
     alt: 'Harsh Sanam portrait, cybersecurity and digital forensics creator based in Quetta, Balochistan, Pakistan.',
-    width: 800,
-    height: 1100,
+    title: 'Harsh Sanam Official Biography Portrait',
+    width: 343,
+    height: 512,
   },
 };
 

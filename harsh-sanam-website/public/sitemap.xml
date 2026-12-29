@@ -2,18 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://YOUR-DOMAIN.com/</loc>
+    <loc>https://harsh-sanam-website.pages.dev/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://YOUR-DOMAIN.com/images/harsh-sanam-cybersecurity.jpg</image:loc>
+      <image:loc>https://harsh-sanam-website.pages.dev/images/harsh-sanam-cybersecurity.jpg</image:loc>
       <image:title>Harsh Sanam — Cybersecurity &amp; Digital Intelligence Creator</image:title>
-      <image:caption>Harsh Sanam, cybersecurity and digital intelligence creator from Quetta, Pakistan.</image:caption>
+      <image:caption>Harsh Sanam, cybersecurity and digital intelligence creator from Quetta, Balochistan, Pakistan.</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://YOUR-DOMAIN.com/images/harsh-sanam-portrait.jpg</image:loc>
-      <image:title>Harsh Sanam Official Portrait</image:title>
-      <image:caption>Harsh Sanam portrait, cybersecurity creator based in Quetta, Balochistan, Pakistan.</image:caption>
+      <image:loc>https://harsh-sanam-website.pages.dev/images/harsh-sanam-portrait.jpg</image:loc>
+      <image:title>Harsh Sanam Official Biography Portrait</image:title>
+      <image:caption>Harsh Sanam portrait, cybersecurity and digital forensics creator based in Quetta, Pakistan.</image:caption>
     </image:image>
   </url>
 </urlset>

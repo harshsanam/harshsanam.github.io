@@ -1,7 +1,10 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
 User-agent: Googlebot-Image
 Allow: /images/
 
-Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
+Sitemap: https://harsh-sanam-website.pages.dev/sitemap.xml

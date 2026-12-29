@@ -1,52 +1,29 @@
 # Harsh Sanam — Official Website
 
-Standalone React + Vite static website establishing the official digital identity of **Harsh Sanam** (Cybersecurity & Digital Intelligence Creator — Quetta, Balochistan, Pakistan).
+Standalone React + Vite static website for **Harsh Sanam** (Cybersecurity & Digital Intelligence Creator — Quetta, Balochistan, Pakistan).
 
-Zero Firebase. Zero backend. Zero paid dependencies. Ready for **GitHub + Cloudflare Pages (Free Plan)**.
+Official live URL: **`https://harsh-sanam-website.pages.dev/`**
 
-## Included Original Photos & SEO Assets
+## Included Original Photos & Verified SEO Assets
 
-- `public/images/harsh-sanam-cybersecurity.jpg` — Primary original portrait (converted from uploaded HEIC without altering face or identity)
-- `public/images/harsh-sanam-portrait.jpg` — Secondary original portrait (converted from uploaded PNG)
-- `public/favicon.svg` — Geometric HS octagonal shield icon
-- `public/sitemap.xml` — Image-enabled XML sitemap referencing both portraits
+- `public/images/harsh-sanam-cybersecurity.jpg` — Primary original portrait (`756×843`, unchanged real photograph)
+- `public/images/harsh-sanam-portrait.jpg` — Secondary original portrait (`343×512`, unchanged real photograph)
+- `public/googlea50d1ad624578247.html` — Google Search Console HTML verification file
+- `public/sitemap.xml` — Valid XML sitemap with Google Images entries pointing to `https://harsh-sanam-website.pages.dev/`
 - `public/robots.txt` — Crawl rules for `Googlebot` and `Googlebot-Image`
-- `public/_headers` — Security and cache headers for Cloudflare Pages
-- `index.html` — Title, meta description, canonical URL, Open Graph, Twitter/X Card, valid Schema.org `Person` JSON-LD with exact `sameAs` URLs, and crawlable `<noscript>` fallback
+- `public/_headers` — HSTS, security, MIME, and caching headers for Cloudflare Pages
+- `index.html` — Exact `google-site-verification` meta tag, canonical URL, Open Graph, Twitter/X Card, Schema.org `@graph` JSON-LD (`Person`, `WebSite`, `ProfilePage`), and crawlable `<noscript>` fallback
 
-## Important: Update Your Domain Before Publishing
+## Build & Deploy (GitHub + Cloudflare Pages Free Plan)
 
-Once Cloudflare Pages gives you your live URL (for example `https://harsh-sanam.pages.dev` or your custom domain like `https://harshsanam.com`), replace `https://YOUR-DOMAIN.com` in these 3 files:
-
-1. `index.html`
-2. `public/sitemap.xml`
-3. `public/robots.txt`
-
-## Simple Deployment Guide (Android Phone Friendly)
-
-1. **Create a GitHub account & repository**
-   - Open `github.com` in Chrome on your Android phone.
-   - Tap **+** → **New repository**, name it `harsh-sanam-website`, and create it.
-
-2. **Upload this folder to GitHub**
-   - Unzip `harsh-sanam-website.zip` on your phone (using Google Files / ZArchiver).
-   - Inside your GitHub repository, tap **Add file** → **Upload files** and upload the contents (`index.html`, `package.json`, `vite.config.js`, `src/`, `public/`).
-   - Tap **Commit changes**. *(Do NOT upload `node_modules`.)*
-
-3. **Deploy free on Cloudflare Pages**
-   - Open `dash.cloudflare.com` and sign in.
-   - Go to **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
-   - Select your `harsh-sanam-website` repository.
-   - Use these exact build settings:
-     - **Framework preset**: `Vite`
-     - **Build command**: `npm run build`
-     - **Build output directory**: `dist`
-   - Tap **Save and Deploy**.
-
-4. **Submit to Google Search Console**
-   - Open `search.google.com/search-console`.
-   - Add your live URL, verify ownership, and submit `https://YOUR-DOMAIN.com/sitemap.xml`.
-   - Add your live website URL to your Instagram, LinkedIn, and YouTube bios so all profiles cross-reference one consistent identity.
+1. Push the contents of this folder to `harshsanam/harsh-sanam-website` (do NOT upload `node_modules` or `dist`).
+2. In Cloudflare Pages:
+   - **Framework preset**: `Vite`
+   - **Build command**: `npm run build`
+   - **Build output directory**: `dist`
+3. After deployment, confirm in Google Search Console:
+   - Meta tag verification (`A7JpEahvQafD0Px_JBypMEykjig3nq4zVFEx9tCE_cc`)
+   - Submit sitemap: `https://harsh-sanam-website.pages.dev/sitemap.xml`
 
 ## Local Build Verification
 
@@ -59,4 +36,4 @@ Production static output is generated in `dist/`.
 
 ## Notes on Search Visibility
 
-No website can guarantee Google indexing, a Knowledge Panel, AI Overview placement, or Google Images ranking. This project provides a technically valid, fast, mobile-first foundation using your real portraits and verified public links.
+No website can guarantee first-page rankings, Knowledge Panels, AI Overviews, or Google Images placement. This project implements a clean, technically valid, long-term SEO foundation using verified information and original photographs only.

@@ -171,6 +171,7 @@ export function Hero() {
             <img
               src={IDENTITY.portraitMain.src}
               alt={IDENTITY.portraitMain.alt}
+              title={IDENTITY.portraitMain.title}
               width={IDENTITY.portraitMain.width}
               height={IDENTITY.portraitMain.height}
               fetchPriority="high"
